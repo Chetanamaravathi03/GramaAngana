@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gram-Bot AI Chatbot</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-variant": "#e2e2e2",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#88d982",
+                        "surface": "#f9f9f9",
+                        "on-tertiary-container": "#86d881",
+                        "primary-fixed": "#acf4a4",
+                        "primary-container": "#1b5e20",
+                        "surface-tint": "#2a6b2c",
+                        "secondary-container": "#fdc003",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#002203",
+                        "surface-container": "#eeeeee",
+                        "on-secondary-container": "#6c5000",
+                        "surface-container-high": "#e8e8e8",
+                        "on-tertiary-fixed": "#002204",
+                        "tertiary-fixed": "#a3f69c",
+                        "surface-bright": "#f9f9f9",
+                        "on-surface": "#1a1c1c",
+                        "tertiary": "#00450d",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-surface-variant": "#41493e",
+                        "secondary-fixed-dim": "#fabd00",
+                        "outline-variant": "#c0c9bb",
+                        "inverse-on-surface": "#f1f1f1",
+                        "primary-fixed-dim": "#91d78a",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#5b4300",
+                        "primary": "#00450d",
+                        "secondary-fixed": "#ffdf9e",
+                        "on-error-container": "#93000a",
+                        "surface-dim": "#dadada",
+                        "on-primary-fixed-variant": "#0c5216",
+                        "on-background": "#1a1c1c",
+                        "on-primary-container": "#90d689",
+                        "inverse-surface": "#2f3131",
+                        "tertiary-container": "#055f18",
+                        "outline": "#717a6d",
+                        "secondary": "#785900",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "on-secondary-fixed": "#261a00",
+                        "inverse-primary": "#91d78a",
+                        "background": "#f9f9f9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "gutter-mobile": "16px",
+                        "touch-target-min": "48px",
+                        "lg": "24px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "xs": "4px",
+                        "margin-mobile": "16px",
+                        "xl": "32px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Public Sans"],
+                        "label-lg": ["Public Sans"],
+                        "display-lg": ["Public Sans"],
+                        "body-lg": ["Public Sans"],
+                        "body-md": ["Public Sans"],
+                        "label-sm": ["Public Sans"],
+                        "title-lg": ["Public Sans"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                        "display-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background flex flex-col min-h-screen">
+<!-- TopAppBar -->
+<header class="bg-surface shadow-sm docked full-width top-0 flex justify-between items-center h-16 px-margin-mobile w-full z-50">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary" data-icon="home_work">home_work</span>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">Grama-Angana</h1>
+</div>
+<div class="flex items-center gap-md">
+<button class="p-2 hover:bg-surface-variant transition-colors rounded-full active:scale-95 duration-200">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<!-- Chat Canvas -->
+<main class="flex-1 flex flex-col pb-[160px] pt-4 overflow-y-auto px-margin-mobile gap-lg">
+<!-- Bot Welcome Message -->
+<div class="flex gap-md items-end max-w-[85%]">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-white text-[20px]" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div class="bg-tertiary-fixed text-on-tertiary-fixed-variant p-md rounded-2xl rounded-bl-none shadow-sm border border-outline-variant">
+<p class="font-body-md text-body-md">Namaskara! I am Gram-Bot. I can help you file complaints, check status, or find government schemes.</p>
+</div>
+</div>
+<!-- User Message Example -->
+<div class="flex flex-col items-end gap-xs w-full">
+<div class="max-w-[80%] bg-primary text-on-primary p-md rounded-2xl rounded-br-none shadow-md">
+<p class="font-body-md text-body-md">How do I check my house tax status?</p>
+</div>
+<span class="text-label-sm font-label-sm text-on-surface-variant px-2">10:42 AM</span>
+</div>
+<!-- Bot Response Example -->
+<div class="flex gap-md items-end max-w-[85%]">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-white text-[20px]" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<div class="bg-tertiary-fixed text-on-tertiary-fixed-variant p-md rounded-2xl rounded-bl-none shadow-sm border border-outline-variant">
+<p class="font-body-md text-body-md">I can help with that. Please select the 'Check my status' option below or type your application ID.</p>
+</div>
+</div>
+<!-- Visual Hero Card (Bento Style) -->
+<div class="w-full h-48 rounded-xl overflow-hidden relative shadow-lg border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A cinematic, wide shot of a lush green Indian rural landscape during the golden hour. A clean, modern community center stands in the foreground, blending traditional architectural elements with contemporary sustainable design. The lighting is warm and inviting, evoking a sense of communal progress and governmental transparency, maintaining the professional Village Courtyard aesthetic with soft shadows and high-key clarity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTM8SsSi6z3R7tApVwCkYKTsG1dKLt1ICSZpaq2dWeGetfpFtqShSyvIEqSRA1OuNyLvBBBd8TQjTB2YKMg1KhQiDWQ0JJhnayL9VlApEA-LV-9bWrLXArDlLGXIwwqgVDlfLCEPIR_jWtTvv8WAZBPFjRFFXmhzmZKzIjGl8oOXfZajHObfjl9A_B-8NVhkBdvFuDTk-4t91_WwhQew-Atq-vjfYX-L3N50tMeA2Om49rS56UbC74t1kVNQaifjli1J1kjaZkLVg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-md">
+<div class="text-white">
+<h3 class="font-title-lg text-title-lg">Digital Panchayat Services</h3>
+<p class="font-label-sm text-label-sm opacity-90">Building a more connected community.</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Action Shell -->
+<section class="fixed bottom-[72px] left-0 w-full bg-surface p-md flex flex-col gap-md z-40">
+<!-- Quick Reply Chips -->
+<div class="flex gap-sm overflow-x-auto pb-xs no-scrollbar">
+<button class="bg-secondary-container text-on-secondary-container px-md py-2 rounded-full whitespace-nowrap font-label-lg text-label-lg shadow-sm active:scale-95 transition-transform border border-secondary">
+                Check my status
+            </button>
+<button class="bg-surface border border-outline text-primary px-md py-2 rounded-full whitespace-nowrap font-label-lg text-label-lg active:scale-95 transition-transform">
+                How to file?
+            </button>
+<button class="bg-surface border border-outline text-primary px-md py-2 rounded-full whitespace-nowrap font-label-lg text-label-lg active:scale-95 transition-transform">
+                Schemes
+            </button>
+</div>
+<!-- Chat Input Field -->
+<div class="flex items-center gap-sm bg-surface-container-high rounded-full px-md py-2 shadow-inner border border-outline-variant">
+<button class="flex items-center justify-center w-10 h-10 text-on-surface-variant active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-body-md font-body-md text-on-surface placeholder-on-surface-variant/60" placeholder="Type your query..." type="text"/>
+<button class="flex items-center justify-center w-10 h-10 text-primary active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="mic">mic</span>
+</button>
+<button class="bg-primary text-on-primary w-10 h-10 rounded-full flex items-center justify-center shadow-md active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="send" style="font-variation-settings: 'FILL' 1;">send</span>
+</button>
+</div>
+</section>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-[72px] px-2 bg-surface shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)] rounded-t-xl">
+<div class="flex flex-col items-center justify-center text-on-surface-variant px-5 py-1 hover:text-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant px-5 py-1 hover:text-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined" data-icon="feedback">feedback</span>
+<span class="font-label-sm text-label-sm">Reports</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant px-5 py-1 hover:text-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined" data-icon="construction">construction</span>
+<span class="font-label-sm text-label-sm">Projects</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-5 py-1 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-label-sm text-label-sm">Gram-Bot</span>
+</div>
+</nav>
+<style>
+        /* Hide scrollbar for cleaner look */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</body></html>

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Complaint Details - Grama-Angana</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-container": "#6c5000",
+                    "tertiary-container": "#055f18",
+                    "on-secondary-fixed-variant": "#5b4300",
+                    "on-tertiary-fixed": "#002204",
+                    "inverse-primary": "#91d78a",
+                    "surface-container-highest": "#e2e2e2",
+                    "surface": "#f9f9f9",
+                    "on-tertiary": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "background": "#f9f9f9",
+                    "on-primary": "#ffffff",
+                    "surface-container": "#eeeeee",
+                    "on-primary-container": "#90d689",
+                    "primary": "#00450d",
+                    "primary-fixed": "#acf4a4",
+                    "on-tertiary-container": "#86d881",
+                    "inverse-on-surface": "#f1f1f1",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#0c5216",
+                    "on-error-container": "#93000a",
+                    "surface-variant": "#e2e2e2",
+                    "surface-bright": "#f9f9f9",
+                    "tertiary-fixed-dim": "#88d982",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-container": "#1b5e20",
+                    "secondary-fixed-dim": "#fabd00",
+                    "secondary": "#785900",
+                    "on-surface": "#1a1c1c",
+                    "inverse-surface": "#2f3131",
+                    "surface-tint": "#2a6b2c",
+                    "on-primary-fixed": "#002203",
+                    "secondary-container": "#fdc003",
+                    "on-error": "#ffffff",
+                    "surface-container-low": "#f3f3f3",
+                    "tertiary": "#00450d",
+                    "tertiary-fixed": "#a3f69c",
+                    "outline-variant": "#c0c9bb",
+                    "outline": "#717a6d",
+                    "on-tertiary-fixed-variant": "#005312",
+                    "on-surface-variant": "#41493e",
+                    "on-secondary-fixed": "#261a00",
+                    "secondary-fixed": "#ffdf9e",
+                    "surface-container-high": "#e8e8e8",
+                    "primary-fixed-dim": "#91d78a",
+                    "error": "#ba1a1a",
+                    "surface-dim": "#dadada",
+                    "on-background": "#1a1c1c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "lg": "24px",
+                    "md": "16px",
+                    "unit": "4px",
+                    "sm": "8px",
+                    "touch-target-min": "48px",
+                    "xs": "4px",
+                    "xl": "32px",
+                    "gutter-mobile": "16px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Public Sans"],
+                    "body-md": ["Public Sans"],
+                    "body-lg": ["Public Sans"],
+                    "title-lg": ["Public Sans"],
+                    "label-sm": ["Public Sans"],
+                    "label-lg": ["Public Sans"],
+                    "headline-md": ["Public Sans"]
+            },
+            "fontSize": {
+                    "display-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "400"}],
+                    "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body-md text-on-surface mb-24">
+<!-- TopAppBar -->
+<header class="bg-surface sticky top-0 z-50 flex justify-between items-center h-16 px-margin-mobile w-full shadow-sm">
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center w-10 h-10 active:scale-95 duration-200 rounded-full hover:bg-surface-variant">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">Complaint Details</h1>
+</div>
+<button class="flex items-center justify-center w-10 h-10 active:scale-95 duration-200 rounded-full hover:bg-surface-variant">
+<span class="material-symbols-outlined text-on-surface-variant">share</span>
+</button>
+</header>
+<main class="max-w-screen-md mx-auto">
+<!-- Evidence Carousel -->
+<section class="relative h-64 w-full overflow-hidden bg-surface-container-highest">
+<div class="flex overflow-x-auto snap-x snap-mandatory hide-scrollbar h-full">
+<div class="flex-none w-full h-full snap-start">
+<img class="w-full h-full object-cover" data-alt="A detailed wide shot of a damaged rural asphalt road with significant potholes and cracks under bright morning sunlight. The surrounding landscape features lush green fields typical of a vibrant Indian village environment, with the road stretching towards a distant horizon. The lighting is crisp and high-contrast, emphasizing the textures of the broken road surface and the serene natural beauty of the countryside." src="https://lh3.googleusercontent.com/aida-public/AB6AXuClutj3BjgnXRRBvDQlL_PoembYzAIz_-d9OQVbPF__CuDhmIMZT7ms6qBTijh0VV8UEjb_lEb63MkwJOyJ62IphbEz-OLzXidXXuP--SqNdK8YmfnRMLZtl7JsByfosPIBAPzXw1ccqu7Lib6X7fke9OBQ0SaXKPhHVZkh2aPvX2aDt5WoJkCewP7uFVFz2VPa0jJuXU08ocxCSqd6lNIwdmBgu8bW2wpH4Y3sGsOcC3YzPM19siCJSIyai9Qo6Uj-LWdYba7a__4"/>
+</div>
+<div class="flex-none w-full h-full snap-start">
+<img class="w-full h-full object-cover" data-alt="A close-up photograph of a large, deep pothole filled with rainwater, reflecting a clear blue sky and sparse white clouds. The rough texture of the grey asphalt surrounds the water, showing clear signs of erosion and neglect in a rural setting. The image uses a natural light palette with deep greens and earthy tones visible in the blurred background, creating a realistic and urgent civic atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7mGxBUciHzBrhZExy1yeai3Bl9w6O2-p_2wRryX-9WrmRJIQWCsZN1g8TYxejaPLHvBVlNQZHOIrf2NmqRSo9OOd1wFKQyDkpPCkWQVsPv7HoIeTotFwrX1RX5nyv0O2myFjD4ZjUlr_TU7ku8GSAxpbdDghoXla9Ytd97l7ITLZ9L2TgQSFj0iYg8H9sMkMdETEMIcg-f4Gd-b2hABBReNPCSQNWpbhDkQt5lecYh-rNCvpVQ88Mi1cJQiKrKFXhTCv66iepVnA"/>
+</div>
+</div>
+<div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2">
+<div class="w-2 h-2 rounded-full bg-white"></div>
+<div class="w-2 h-2 rounded-full bg-white/50"></div>
+<div class="w-2 h-2 rounded-full bg-white/50"></div>
+</div>
+</section>
+<div class="px-margin-mobile space-y-md mt-md">
+<!-- Progress Tracker -->
+<section class="bg-white rounded-xl p-md border border-outline-variant shadow-sm">
+<h3 class="font-label-lg text-label-lg text-outline mb-4">COMPLAINT STATUS</h3>
+<div class="relative flex justify-between items-start">
+<div class="absolute top-4 left-0 w-full h-1 bg-surface-container-highest -z-10">
+<div class="h-full bg-primary w-2/3"></div>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary">Submitted</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">check</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary">Reviewing</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary-container text-white flex items-center justify-center border-2 border-white">
+<span class="material-symbols-outlined text-[18px]">engineering</span>
+</div>
+<span class="font-label-sm text-label-sm font-bold text-primary">Assigned</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-surface-container-highest text-outline flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">done_all</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">Resolved</span>
+</div>
+</div>
+</section>
+<!-- CARD 1: Basic Info -->
+<section class="bg-white rounded-xl p-md border border-outline-variant shadow-sm space-y-md">
+<div class="flex justify-between items-start">
+<div>
+<p class="font-label-sm text-label-sm text-outline">ID: #C-2024-8842</p>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-primary text-[20px]">construction</span>
+<span class="font-title-lg text-title-lg text-on-surface">Road Maintenance</span>
+</div>
+</div>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-lg text-label-lg">High Severity</span>
+</div>
+<div class="pt-sm border-t border-outline-variant flex justify-between items-center">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span class="text-label-lg font-label-lg">Oct 12, 2024 • 10:30 AM</span>
+</div>
+<button class="text-primary font-label-lg flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">content_copy</span> Copy
+                    </button>
+</div>
+</section>
+<!-- CARD 2: Description -->
+<section class="bg-white rounded-xl p-md border border-outline-variant shadow-sm">
+<h2 class="font-title-lg text-title-lg text-on-surface mb-2">Severe Potholes near Village Primary School</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    The main access road connecting the village square to the primary school has developed several deep potholes after the recent monsoon rains. It is becoming extremely dangerous for children walking to school and for two-wheelers. Immediate repair is requested before any accidents occur.
+                </p>
+</section>
+<!-- CARD 3: Location -->
+<section class="bg-white rounded-xl p-md border border-outline-variant shadow-sm space-y-sm">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary">location_on</span>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">School Road, Ward No. 4</p>
+<p class="font-label-sm text-label-sm text-outline">Grama Panchayat Office Neighborhood</p>
+</div>
+</div>
+<div class="h-32 rounded-lg bg-surface-container-high overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="A stylized overhead map view of a rural village layout with clearly defined green agricultural plots, small clusters of houses, and a winding main road. A prominent red location pin is placed on a specific road intersection. The map has a clean, modern aesthetic with high contrast and legible pathways, fitting a professional government administration tool." data-location="Rural Karnataka, India" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMeujb9g19IuBcIm8s8SvrHgRsUjVqmNsIEC4DveNbohTRNNhJYfKSSwIt6A5uDZV4M2oLzbhlhBLVqmGIJQ_0LtX7cLq8fWGemdn6ORjey-ghYv0_5J7sFjzKy3NsL0-2g12r926vrw7Ddph82WANazaDiOIK2i6_G7OkKd4layZqjebYfeA86KlWBP9EGrvxTrlJy2j07Yn0MVggdRxpqzHxvrhnduF85ZsZlIHAHQs9DuCJBJd31SatHwecPvl4xgTWJ-XjNgU"/>
+<div class="absolute inset-0 bg-primary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-error text-[48px]" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+</section>
+<!-- CARD 4: AI Analysis -->
+<section class="bg-primary/5 rounded-xl p-md border border-primary/20 shadow-sm relative overflow-hidden">
+<div class="absolute -right-4 -top-4 opacity-10">
+<span class="material-symbols-outlined text-[120px]">auto_awesome</span>
+</div>
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary text-[20px]">auto_awesome</span>
+<h3 class="font-title-lg text-title-lg text-primary">AI Analysis</h3>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-3">
+<div class="bg-white/80 p-3 rounded-lg">
+<p class="font-label-sm text-label-sm text-outline">Priority Score</p>
+<p class="font-display-lg text-display-lg text-primary">8.5/10</p>
+</div>
+<div class="bg-white/80 p-3 rounded-lg">
+<p class="font-label-sm text-label-sm text-outline">Category Match</p>
+<p class="font-title-lg text-title-lg text-primary">Infrastructure</p>
+</div>
+</div>
+<p class="font-label-lg text-label-lg text-on-primary-fixed-variant italic">
+                    "AI detected significant safety hazard for pedestrians and school children. High urgency recommended."
+                </p>
+</section>
+<!-- CARD 5: Timeline -->
+<section class="bg-white rounded-xl p-md border border-outline-variant shadow-sm">
+<h3 class="font-title-lg text-title-lg text-on-surface mb-md">Activity Log</h3>
+<div class="space-y-6 relative before:content-[''] before:absolute before:left-[11px] before:top-2 before:bottom-2 before:w-[2px] before:bg-surface-container-highest">
+<div class="relative pl-10">
+<div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-primary flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-[14px] text-white">engineering</span>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface">Work Assigned to Junior Engineer</p>
+<p class="font-label-sm text-label-sm text-outline">Oct 14, 2:15 PM • By S. Patil (Admin)</p>
+</div>
+<div class="relative pl-10">
+<div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-surface-container-highest flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-[14px] text-outline">visibility</span>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface">Under Review by Panchayat</p>
+<p class="font-label-sm text-label-sm text-outline">Oct 13, 9:00 AM • Auto-verified</p>
+</div>
+<div class="relative pl-10">
+<div class="absolute left-0 top-1 w-6 h-6 rounded-full bg-surface-container-highest flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-[14px] text-outline">send</span>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface">Complaint Submitted</p>
+<p class="font-label-sm text-label-sm text-outline">Oct 12, 10:30 AM • By Citizen</p>
+</div>
+</div>
+</section>
+<!-- CARD 6: Resolution (Wait state) -->
+<section class="bg-surface-container-low rounded-xl p-md border border-dashed border-outline-variant text-center py-xl">
+<span class="material-symbols-outlined text-outline text-[48px] mb-2">pending_actions</span>
+<p class="font-title-lg text-title-lg text-on-surface-variant">Resolution Pending</p>
+<p class="font-body-md text-body-md text-outline">Repairs are expected to be completed within 5 working days.</p>
+</section>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-[72px] px-2 bg-surface dark:bg-inverse-surface border-t border-outline-variant shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-5 py-1 hover:text-primary transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-5 py-1 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">feedback</span>
+<span class="font-label-sm text-label-sm">Reports</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-5 py-1 hover:text-primary transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">construction</span>
+<span class="font-label-sm text-label-sm">Projects</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-5 py-1 hover:text-primary transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-label-sm text-label-sm">Gram-Bot</span>
+</a>
+</nav>
+</body></html>

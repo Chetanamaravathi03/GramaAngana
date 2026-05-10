@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Report an Issue - Grama-Angana</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#e8e8e8",
+                        "surface-container-low": "#f3f3f3",
+                        "background": "#f9f9f9",
+                        "tertiary-container": "#055f18",
+                        "surface-tint": "#2a6b2c",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#5b4300",
+                        "on-surface": "#1a1c1c",
+                        "primary-fixed": "#acf4a4",
+                        "outline": "#717a6d",
+                        "secondary-fixed": "#ffdf9e",
+                        "surface": "#f9f9f9",
+                        "secondary-fixed-dim": "#fabd00",
+                        "primary-fixed-dim": "#91d78a",
+                        "tertiary": "#00450d",
+                        "on-secondary-fixed": "#261a00",
+                        "on-primary-container": "#90d689",
+                        "secondary": "#785900",
+                        "surface-container": "#eeeeee",
+                        "inverse-primary": "#91d78a",
+                        "tertiary-fixed": "#a3f69c",
+                        "secondary-container": "#fdc003",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#2f3131",
+                        "surface-variant": "#e2e2e2",
+                        "error-container": "#ffdad6",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-background": "#1a1c1c",
+                        "tertiary-fixed-dim": "#88d982",
+                        "primary": "#00450d",
+                        "outline-variant": "#c0c9bb",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#86d881",
+                        "on-primary-fixed-variant": "#0c5216",
+                        "primary-container": "#1b5e20",
+                        "on-surface-variant": "#41493e",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#dadada",
+                        "surface-bright": "#f9f9f9",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed": "#002204",
+                        "on-primary-fixed": "#002203",
+                        "inverse-on-surface": "#f1f1f1",
+                        "on-tertiary-fixed-variant": "#005312",
+                        "on-secondary-container": "#6c5000"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "lg": "24px",
+                        "xl": "32px",
+                        "unit": "4px",
+                        "xs": "4px",
+                        "sm": "8px",
+                        "touch-target-min": "48px",
+                        "md": "16px",
+                        "gutter-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Public Sans"],
+                        "headline-md": ["Public Sans"],
+                        "display-lg": ["Public Sans"],
+                        "body-md": ["Public Sans"],
+                        "label-lg": ["Public Sans"],
+                        "title-lg": ["Public Sans"],
+                        "label-sm": ["Public Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "26px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "display-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1px", "fontWeight": "500"}],
+                        "title-lg": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .waveform-bar {
+            width: 3px;
+            height: 12px;
+            background-color: white;
+            border-radius: 10px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="bg-surface sticky top-0 z-50 shadow-sm flex justify-between items-center h-16 px-margin-mobile w-full">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 duration-200 w-touch-target-min h-touch-target-min flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="font-headline-md text-headline-md font-bold text-primary">Report an Issue</h1>
+</div>
+<button class="active:scale-95 duration-200 w-touch-target-min h-touch-target-min flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">notifications</span>
+</button>
+</header>
+<main class="px-margin-mobile py-sm space-y-lg">
+<!-- Mandatory Photo Section -->
+<section class="mt-4">
+<div class="flex items-center justify-between mb-sm">
+<h2 class="font-title-lg text-title-lg text-on-surface">Evidence Photos</h2>
+<span class="text-label-sm font-label-sm text-outline">Mandatory (1-3)</span>
+</div>
+<div class="grid grid-cols-3 gap-sm">
+<div class="aspect-square border-2 border-dashed border-outline-variant rounded-xl flex flex-col items-center justify-center bg-surface-container-low active:bg-surface-container transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-primary mb-2">add_a_photo</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Add Photo</span>
+</div>
+<div class="aspect-square bg-surface-container-high rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-outline-variant text-[40px]">image</span>
+</div>
+<div class="aspect-square bg-surface-container-high rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-outline-variant text-[40px]">image</span>
+</div>
+</div>
+</section>
+<!-- Voice Input Section -->
+<section class="flex flex-col items-center justify-center py-lg bg-surface-container-lowest rounded-xl border border-outline-variant">
+<button class="w-[72px] h-[72px] bg-primary text-on-primary rounded-full flex items-center justify-center shadow-lg active:scale-90 transition-transform mb-sm">
+<span class="material-symbols-outlined text-[32px]">mic</span>
+</button>
+<p class="font-title-lg text-title-lg text-primary mb-2">Speak your complaint</p>
+<div class="flex gap-1 items-center h-6">
+<div class="waveform-bar h-4 bg-primary opacity-30"></div>
+<div class="waveform-bar h-6 bg-primary opacity-50"></div>
+<div class="waveform-bar h-2 bg-primary opacity-20"></div>
+<div class="waveform-bar h-5 bg-primary"></div>
+<div class="waveform-bar h-3 bg-primary opacity-60"></div>
+</div>
+</section>
+<!-- AI Analysis Insight -->
+<section class="bg-tertiary-container/10 border border-tertiary-container/20 rounded-xl p-md flex gap-4">
+<div class="w-10 h-10 bg-tertiary-container rounded-full flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-on-tertiary text-body-lg" data-weight="fill">auto_awesome</span>
+</div>
+<div>
+<h3 class="font-label-lg text-label-lg text-primary font-bold">AI Analysis</h3>
+<p class="text-label-sm font-label-sm text-on-surface-variant mt-1">Based on your voice input, we suggest category <span class="font-bold text-primary">Road/Pothole</span> and <span class="font-bold text-primary">High</span> severity.</p>
+</div>
+</section>
+<!-- Category Grid -->
+<section>
+<h2 class="font-title-lg text-title-lg text-on-surface mb-md">Category</h2>
+<div class="flex flex-wrap gap-sm">
+<button class="px-md py-sm bg-primary text-on-primary rounded-full font-label-lg text-label-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">engineering</span> Road/Pothole
+                </button>
+<button class="px-md py-sm border border-outline-variant text-on-surface-variant rounded-full font-label-lg text-label-lg flex items-center gap-2 hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[18px]">water_drop</span> Water Supply
+                </button>
+<button class="px-md py-sm border border-outline-variant text-on-surface-variant rounded-full font-label-lg text-label-lg flex items-center gap-2 hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[18px]">lightbulb</span> Streetlight
+                </button>
+<button class="px-md py-sm border border-outline-variant text-on-surface-variant rounded-full font-label-lg text-label-lg flex items-center gap-2 hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[18px]">waves</span> Drainage
+                </button>
+</div>
+</section>
+<!-- Severity Toggle -->
+<section>
+<h2 class="font-title-lg text-title-lg text-on-surface mb-md">Severity Level</h2>
+<div class="grid grid-cols-3 bg-surface-container rounded-xl p-1 gap-1">
+<button class="py-sm rounded-lg font-label-lg text-label-lg bg-surface text-on-surface-variant text-center border border-outline-variant/30">Low</button>
+<button class="py-sm rounded-lg font-label-lg text-label-lg bg-surface text-on-surface-variant text-center border border-outline-variant/30">Medium</button>
+<button class="py-sm rounded-lg font-label-lg text-label-lg bg-error text-on-error text-center shadow-sm font-bold">High</button>
+</div>
+</section>
+<!-- Input Fields -->
+<section class="space-y-md">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface-variant mb-2">Brief Title</label>
+<input class="w-full bg-surface-container-low border-outline-variant rounded-xl h-touch-target-min px-md focus:border-primary focus:ring-1 focus:ring-primary outline-none" placeholder="Large pothole near village school" type="text"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface-variant mb-2">Description</label>
+<textarea class="w-full bg-surface-container-low border-outline-variant rounded-xl p-md focus:border-primary focus:ring-1 focus:ring-primary outline-none" placeholder="Describe the issue in detail..." rows="4">There is a very deep pothole right in front of the primary school entrance. It is causing traffic jams and is dangerous for children crossing the road during school hours. Several people have reported tire damage already.</textarea>
+</div>
+</section>
+<!-- Location Section -->
+<section>
+<h2 class="font-title-lg text-title-lg text-on-surface mb-md">Location Details</h2>
+<div class="border border-outline-variant rounded-xl overflow-hidden bg-surface-container-lowest shadow-sm">
+<div class="h-40 w-full relative">
+<img class="w-full h-full object-cover" data-alt="A clean, minimalist satellite map view showing a rural village intersection with green fields and narrow roads. The style is professional and informative, utilizing a soft color palette of greens and greys to convey geographical clarity. A bright red pin is placed prominently at a crossroad to indicate a specific location under sunny daylight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8TBpkjBzZDeburH7iRv5BKkmi7z8dvUnUK9UtZLpJG0qEbzj-zxqDgnzQAz6o4drD6NIVTQZg7bQBipuZPQUXdda0heOwP9kESkXZZv5WwMhDm23qkguLGKUjdOr8Y2WItQKCYyEVnzpFxBBwjitJm-tOyw9fKz-M2MW0JavgSDEs7CuWlyK2zdvgXjAeGPOLeqmOvVokVOKEkvWAV-ZiEs9nzcAD9ySK8ctMJk-E7Q_0jnbEXRtP_tXrAoDyWkH_Ezp8e1wHO1o"/>
+<div class="absolute inset-0 bg-black/5 flex items-center justify-center">
+<span class="material-symbols-outlined text-error text-[48px]" data-weight="fill">location_on</span>
+</div>
+</div>
+<div class="p-md flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">my_location</span>
+<div>
+<p class="font-label-lg text-label-lg text-on-surface">GPS Coordinates Detected</p>
+<p class="text-label-sm font-label-sm text-outline">12.9716° N, 77.5946° E • Mandya Rural District</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Submit Button -->
+<footer class="pt-4">
+<button class="w-full h-[56px] bg-primary text-on-primary rounded-xl font-headline-md text-body-lg font-bold flex items-center justify-center gap-2 active:scale-95 transition-all shadow-md">
+<span class="material-symbols-outlined">send</span>
+                Submit Complaint
+            </button>
+<p class="text-center text-label-sm font-label-sm text-outline mt-sm pb-12">By submitting, you agree to our civic transparency guidelines.</p>
+</footer>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-[72px] px-2 bg-surface shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)] rounded-t-xl">
+<div class="flex flex-col items-center justify-center text-on-surface-variant px-5 py-1">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-5 py-1">
+<span class="material-symbols-outlined" data-weight="fill">feedback</span>
+<span class="font-label-sm text-label-sm">Reports</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant px-5 py-1">
+<span class="material-symbols-outlined">construction</span>
+<span class="font-label-sm text-label-sm">Projects</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant px-5 py-1">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-label-sm text-label-sm">Gram-Bot</span>
+</div>
+</nav>
+</body></html>
